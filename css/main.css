@@ -1,0 +1,382 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+  list-style-type: none;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  max-width: 1280px;
+}
+
+.cravity .container {
+  padding: 100px 0;
+}
+.cravity .container .hero {
+  display: flex;
+  gap: 274px;
+}
+.cravity .container .hero .hero-left h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 80px;
+  line-height: 90px;
+  letter-spacing: 0%;
+}
+.cravity .container .hero .hero-left h1 span {
+  color: #00CB9C;
+}
+.cravity .container .hero .hero-left h1 .yelo {
+  color: #0D5ACC;
+}
+.cravity .container .hero .hero-left h1 .blue {
+  color: #B6E01B;
+}
+.cravity .container .hero .hero-left p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  color: #4D597C;
+}
+.cravity .container .hero .hero-left .elementry-btn {
+  background-color: #5BC7E8;
+  color: white;
+  width: 200px;
+  height: 54px;
+  border: none;
+  border-radius: 500px;
+}
+.cravity .container .hero .hero-left .middle-btn {
+  width: 180px;
+  height: 54px;
+  background-color: #00CB9C;
+  color: white;
+  border: none;
+  border-radius: 500px;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  .cravity .container .hero {
+    justify-content: center;
+  }
+  .cravity .container .hero .hero-left h1 {
+    font-size: 34px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .cravity .container .hero {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .cravity .container .hero .hero-left {
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }
+}
+.a .container .hero {
+  justify-content: center;
+}
+.a .container .hero .hero-1 {
+  text-align: center;
+}
+.a .container .hero .hero-1 h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 56px;
+  line-height: 70px;
+  letter-spacing: 0%;
+}
+.a .container .hero .hero-2 {
+  text-align: center;
+  padding-bottom: 40px;
+  color: white;
+  justify-content: center;
+}
+.a .container .hero .hero-2 p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  .a {
+    width: 100%;
+  }
+  .a .container .hero {
+    flex-wrap: wrap;
+  }
+  .a .container .hero .hero-1 h1 {
+    font-size: 34px;
+  }
+  .a .container .hero .hero-2 p {
+    text-align: center;
+    font-size: 24px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .a {
+    width: 100%;
+  }
+  .a .container .hero .hero-1 h1 {
+    font-size: 15px;
+  }
+  .a .container .hero .hero-2 P {
+    display: none;
+  }
+}
+.elementary {
+  margin-top: 120px;
+}
+.elementary .container .hero {
+  display: flex;
+  gap: 167px;
+}
+.elementary .container .hero-right h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 59px;
+  line-height: 70px;
+  letter-spacing: 0%;
+}
+.elementary .container .hero-right p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  .elementary {
+    width: 100%;
+  }
+  .elementary .container .hero {
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+  }
+  .elementary .container .hero .hero-left img {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .elementary {
+    width: 100%;
+  }
+  .elementary .container .hero {
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+  }
+  .elementary .container .hero .hero-left img {
+    width: 100%;
+  }
+}
+.middle {
+  margin-top: 120px;
+}
+.middle .container {
+  display: flex;
+  align-items: center;
+  gap: 276px;
+}
+.middle .container .hero-left h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing: 0%;
+}
+.middle .container .hero-left h1 span {
+  color: #00CB9C;
+}
+.middle .container .hero-left p {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 36px;
+  line-height: 46px;
+  letter-spacing: 0%;
+  color: #08294D;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  .middle .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .middle .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+.img-1 {
+  margin-top: 120px;
+}
+.img-1 img {
+  width: 100%;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  .img-1 img {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .img-1 img {
+    width: 100%;
+  }
+}
+.acces .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 180px;
+}
+.acces .container .hero-2 h1 {
+  color: #0D5ACC;
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 60px;
+  line-height: 70px;
+  letter-spacing: 0%;
+}
+.acces .container .hero-2 .p-1 {
+  width: 389px;
+  height: 96px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  color: #4D597C;
+}
+.acces .container .hero-2 .p2 {
+  width: 437px;
+  height: 224px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  color: #4D597C;
+}
+.acces .container .hero-2 .meet-btn {
+  width: 194px;
+  height: 49px;
+  color: white;
+  background-color: #0D5ACC;
+  border: none;
+  border-radius: 5000px;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  .acces .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .acces .container {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+.orta .container .h1 {
+  text-align: center;
+}
+.orta .container .h1 h1 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 55px;
+  line-height: 70px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.orta .container .h1 h1 span {
+  color: #0D5ACC;
+}
+.orta .container .h1 .carer-btn {
+  width: 223px;
+  height: 49px;
+  background-color: #0D5ACC;
+  color: white;
+  border: none;
+  border-radius: 500px;
+}
+.orta .container .h1 .enter-btn {
+  width: 192px;
+  height: 49px;
+  background-color: #0D5ACC;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  margin-left: 20px;
+}
+
+footer .bronx {
+  margin-top: 120px;
+  width: 100%;
+  height: 100vh;
+  background-color: #08294D;
+}
+footer .bronx .hero img {
+  margin-top: 120px;
+}
+footer .bronx .hero-2 {
+  display: flex;
+  gap: 120px;
+  color: white;
+}
+
+@media only screen and (min-width: 767px) and (max-width: 1024px) {
+  footer .bronx {
+    width: 100%;
+  }
+  footer .bronx .hero-2 ul {
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 768px) {
+  footer .bronx {
+    width: 100%;
+    justify-content: center;
+  }
+  footer .bronx .hero-2 ul {
+    text-align: center;
+  }
+}/*# sourceMappingURL=main.css.map */
